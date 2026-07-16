@@ -1,0 +1,28 @@
+﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
+using Moq;
+using BankCore.Core.Services;
+using BankCore.Core.Interfaces;
+using BankCore.Core.Models;
+
+namespace BankCore.Tests.MSTest
+{
+    [TestClass]
+    public class TransactionServiceTests
+    {
+        [TestMethod]
+        public void Withdraw_ShouldCallUpdate()
+        {
+            // 1. Fake the database
+            var mockRepo = new Mock<IAccountRepository>();
+            mockRepo.Setup(r => r.GetById(1)).Returns(new Account { Id = 1, Balance = 1000 });
+
+            // 2. Test the service with the fake
+            var service = new TransactionService(mockRepo.Object);
+            service.Withdraw(1, 100);
+
+            // 3. PROOF: Check that Update was called
+            mockRepo.Verify(r => r.Update(It.IsAny<Account>()), Times.Once);
+        }
+    }
+}
+

@@ -1,0 +1,11 @@
+﻿using BankCore.Core.Models;
+
+namespace BankCore.Core.Interfaces;
+
+public interface IAccountRepository
+{
+    Account? GetById(int id);
+    List<Account> GetAll();
+    void Add(Account account);
+    void Update(Account account);
+}

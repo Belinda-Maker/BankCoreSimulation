@@ -1,0 +1,10 @@
+TestCaseID,Module,Implemented,TestFile,Notes
+TC-ACCT-001,Account Management,Yes,BankCore.Tests.NSTest\AccountManagementFullTests.cs,CreateAccount test present
+TC-ACCT-002,Account Management,Yes,BankCore.Tests.NSTest\AccountManagementFullTests.cs,Account number uniqueness tests present
+TC-ACCT-003,Account Management,Partial,BankCore.Tests.NSTest\AccountCreationTests.cs,Additional Update/Closure tests needed
+TC-TXN-001,Transaction Engine,Partial,BankCore.Tests.NUnit\DepositTests.cs,Many txn tests present; decision table in xUnit exists
+TC-INT-001,Interest,Yes,BankCore.Tests.xUnit\InterestCalculatorTests.cs,Interest tests present
+TC-LOAN-001,Loan Processing,Yes,BankCore.Tests.xUnit\LoanServiceTests.cs,Loan apply/approve/disburse tests present
+TC-RPT-001,Reporting,Partial,BankCore.Tests.NUnit\UnitTest1.cs,Reporting tests partly missing
+TC-AUTH-001,Authentication,Partial,BankCore.Tests.MSTest\AuthenticationTests.cs,Session/token expiry tests missing
+TC-VAL-001,Validation,Partial,BankCore.Tests.MSTest\AccountCreationTests.cs,Validation coverage moderate

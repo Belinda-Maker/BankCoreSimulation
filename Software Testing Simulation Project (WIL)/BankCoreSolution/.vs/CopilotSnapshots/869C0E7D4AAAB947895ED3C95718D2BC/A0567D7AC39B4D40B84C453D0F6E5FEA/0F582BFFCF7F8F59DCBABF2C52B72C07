@@ -1,0 +1,6 @@
+﻿namespace BankCore.Core.Interfaces;
+
+public interface IAccountService { }
+public interface ITransactionService { }
+public interface IReportService { }
+public interface ILoanService { }

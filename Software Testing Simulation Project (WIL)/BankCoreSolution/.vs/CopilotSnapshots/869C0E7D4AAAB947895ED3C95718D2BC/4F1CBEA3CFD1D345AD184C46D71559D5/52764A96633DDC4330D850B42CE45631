@@ -1,0 +1,9 @@
+﻿namespace BankCore.Core.Interfaces;
+
+public interface IReportingService
+{
+    void GenerateMonthlyReport(int month, int year);
+    OperationResult<AccountStatement> GenerateStatement(int accountId, System.DateTime from, System.DateTime to);
+    OperationResult<System.Collections.Generic.List<BankCore.Core.Models.AuditLog>> GetAuditLog(System.DateTime from, System.DateTime to);
+    OperationResult<string> GenerateSummaryReport(System.DateTime reportDate);
+}

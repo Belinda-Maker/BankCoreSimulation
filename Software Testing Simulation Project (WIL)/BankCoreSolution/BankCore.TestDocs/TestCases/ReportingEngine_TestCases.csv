@@ -1,0 +1,11 @@
+Test Case ID,Test Suite,Test Title,Preconditions,Test Steps,Expected Result,Actual Result,Pass/Fail,Defect Reference,Priority,Test Type,Technique Used
+TC-RPT-001,Reporting Engine,Generate account statement PDF,User has Report.Read,Call GenerateStatement(accountId, from, to) and export to PDF,PDF generated with transactions and balances,, , ,High,Positive,EP
+TC-RPT-002,Reporting Engine,Generate transaction history CSV,User has Report.Read,Call GenerateStatement and export CSV,CSV contains correct transactions,, , ,High,Positive,EP
+TC-RPT-003,Reporting Engine,Generate interest summary XLSX,User has Report.Read,Call GenerateSummaryReport(period),XLSX with totals per account,, , ,Medium,Positive,EP
+TC-RPT-004,Reporting Engine,Generate loan schedule report,Loan Active,Call GenerateLoanScheduleReport(loanId),PDF with amortization schedule,, , ,Medium,Positive,EP
+TC-RPT-005,Reporting Engine,Generate accounts balance summary CSV,User has Report.Read,Call GenerateSummaryReport and export CSV,CSV with balances per account,, , ,Medium,Positive,EP
+TC-RPT-006,Reporting Engine,Generate with no data fails,No data for range,Call GenerateStatement,Failure: No data to report or empty report,, , ,Medium,Negative,EG
+TC-RPT-007,Reporting Engine,Unauthorized report request,User lacks permission,Call GenerateStatement,403 Forbidden or Failure,, , ,High,Negative,Security
+TC-RPT-008,Reporting Engine,Date range invalid from>to,,Call GenerateStatement(from>to),ArgumentException or Failure,, , ,High,Negative,BVA
+TC-RPT-009,Reporting Engine,Large statement performance,Account with 5000 txns,Call GenerateStatement(12 months),Time <= threshold and completes,, , ,High,Non-Functional,Performance
+TC-RPT-010,Reporting Engine,Unsupported export format,User has Report.Read,Call export with unsupported format DOCX,ArgumentException: Format not supported,, , ,Medium,Negative,EG

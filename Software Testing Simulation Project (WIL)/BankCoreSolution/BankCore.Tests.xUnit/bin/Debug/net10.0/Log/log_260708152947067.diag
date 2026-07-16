@@ -1,0 +1,15 @@
+2026-07-08T15:29:47.0894221+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 1.9.1+cb5afc3bb9bb01ebd75b57f89e8358b914ee2a49
+2026-07-08T15:29:47.3443085+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-07-08T15:29:47.3479335+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-07-08T15:29:47.3479802+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 15:29:46.850
+2026-07-08T15:29:47.3485055+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 23568
+2026-07-08T15:29:47.3502523+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 10.0.9
+2026-07-08T15:29:47.3503983+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.9\System.Private.CoreLib.dll
+2026-07-08T15:29:47.3504369+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-07-08T15:29:47.3508808+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\belin\Downloads\Software Testing Simulation Project (WIL) 2\Software Testing Simulation Project (WIL)\BankCoreSolution\BankCore.Tests.xUnit\bin\Debug\net10.0\BankCore.Tests.xUnit.dll
+2026-07-08T15:29:47.3517112+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\belin\Downloads\Software Testing Simulation Project (WIL) 2\Software Testing Simulation Project (WIL)\BankCoreSolution\BankCore.Tests.xUnit\bin\Debug\net10.0\Log --results-directory C:\Users\belin\Downloads\Software Testing Simulation Project (WIL) 2\Software Testing Simulation Project (WIL)\BankCoreSolution\TestResults --client-port 58767'
+2026-07-08T15:29:47.3574648+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-07-08T15:29:48.3703284+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-07-08T15:29:48.4494184+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-07-08T15:29:50.8360604+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: '30ea7c6e-dd24-4152-a360-1387158cd41d' Version: '3.2.2' DisplayName: 'xUnit.net v3 Microsoft.Testing.Platform test framework' Description: 'xUnit.net v3 Microsoft.Testing.Platform test framework'
+2026-07-08T15:29:50.8616579+00:00 xUnit.net INFORMATION xUnit.net v3 In-Process Runner v3.2.2+728c1dce01 (64-bit .NET 10.0.9)

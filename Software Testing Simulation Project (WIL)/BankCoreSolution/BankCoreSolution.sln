@@ -1,0 +1,54 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.6.11819.183
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankCore.Core", "BankCore.Core\BankCore.Core.csproj", "{A1B2C3D4-0001-0001-0001-000000000001}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankCore.Data", "BankCore.Data\BankCore.Data.csproj", "{A1B2C3D4-0002-0002-0002-000000000002}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankCore.App", "BankCore.App\BankCore.App.csproj", "{A1B2C3D4-0003-0003-0003-000000000003}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankCore.Tests.MSTest", "BankCore.Tests.NSTest\BankCore.Tests.MSTest.csproj", "{699B9AE9-6C1A-47D7-BBB4-9D9C2F77A78E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankCore.Tests.NUnit", "BankCore.Tests.NUnit\BankCore.Tests.NUnit.csproj", "{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankCore.Tests.xUnit", "BankCore.Tests.xUnit\BankCore.Tests.xUnit.csproj", "{72BB5756-79DC-46AB-B993-C0C13A46E57B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1B2C3D4-0001-0001-0001-000000000001}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1B2C3D4-0001-0001-0001-000000000001}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1B2C3D4-0001-0001-0001-000000000001}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1B2C3D4-0001-0001-0001-000000000001}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1B2C3D4-0002-0002-0002-000000000002}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1B2C3D4-0002-0002-0002-000000000002}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1B2C3D4-0002-0002-0002-000000000002}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1B2C3D4-0002-0002-0002-000000000002}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1B2C3D4-0003-0003-0003-000000000003}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1B2C3D4-0003-0003-0003-000000000003}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1B2C3D4-0003-0003-0003-000000000003}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1B2C3D4-0003-0003-0003-000000000003}.Release|Any CPU.Build.0 = Release|Any CPU
+		{699B9AE9-6C1A-47D7-BBB4-9D9C2F77A78E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{699B9AE9-6C1A-47D7-BBB4-9D9C2F77A78E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{699B9AE9-6C1A-47D7-BBB4-9D9C2F77A78E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{699B9AE9-6C1A-47D7-BBB4-9D9C2F77A78E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}.Release|Any CPU.Build.0 = Release|Any CPU
+		{72BB5756-79DC-46AB-B993-C0C13A46E57B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72BB5756-79DC-46AB-B993-C0C13A46E57B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72BB5756-79DC-46AB-B993-C0C13A46E57B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72BB5756-79DC-46AB-B993-C0C13A46E57B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C438763C-C8F9-41AD-86FA-9A29EF1DA3B6}
+	EndGlobalSection
+EndGlobal

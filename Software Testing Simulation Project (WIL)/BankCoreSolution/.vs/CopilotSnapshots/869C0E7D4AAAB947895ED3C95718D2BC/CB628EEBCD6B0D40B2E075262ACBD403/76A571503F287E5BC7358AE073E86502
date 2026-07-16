@@ -1,0 +1,38 @@
+﻿using BankCore.Core.Interfaces;
+using BankCore.Core.Models;
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+public class TransactionEngineDecisionTableTests
+{
+    [Theory]
+    [InlineData(true, true, true, true)] // C1: Approve
+    [InlineData(true, true, false, false)] // C2: Reject
+    [InlineData(true, false, true, false)] // C3: Reject
+    [InlineData(true, false, false, false)]// C4: Reject
+    [InlineData(false, true, true, false)] // C5: Reject
+    [InlineData(false, true, false, false)]// C6: Reject
+    [InlineData(false, false, true, false)]// C7: Reject
+    [InlineData(false, false, false, false)]// C8: Reject
+    public void ProcessTransaction_DecisionTable_ShouldReturnExpected(
+    public void ProcessTransaction_DecisionTable_ShouldReturnExpected(
+bool accountValid, bool amountValid, bool dailyLimitOk, bool expected)
+    {
+        // Arrange
+        var mockRepo = new Moq.Mock<IAccountRepository>(); // change this to whatever repo your engine uses
+        var engine = new TransactionEngine(mockRepo.Object); // change this to match your constructor
+
+        // Create fake account data based on the 3 bools
+        var account = new Account { Id = 1, IsActive = accountValid };
+        var amount = amountValid ? 100m : -100m; // valid = 100, invalid = -100
+        var dailyUsed = dailyLimitOk ? 0m : 10000m; // ok = 0, not ok = over limit
+
+        mockRepo.Setup(r => r.GetById(1)).Returns(account);
+
+        // Act
+        var result = engine.ProcessTransaction(account.Id, amount, "Withdrawal", dailyUsed);
+
+        // Assert
+        Assert.Equal(expected, result.IsApproved);
+    }

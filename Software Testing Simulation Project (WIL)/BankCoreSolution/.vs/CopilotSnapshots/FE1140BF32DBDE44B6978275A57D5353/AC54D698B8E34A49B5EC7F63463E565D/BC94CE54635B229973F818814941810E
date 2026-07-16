@@ -1,0 +1,13 @@
+﻿namespace BankCore.Core.Models;
+
+public class Transaction
+{
+    public int Id { get; set; }
+    public int AccountId { get; set; } // Who sent / who withdrew
+    public int? TargetAccountId { get; set; } // Who received - null for Deposit/Withdrawal
+    public TransactionType Type { get; set; }
+    public decimal Amount { get; set; }
+    public DateTime Timestamp { get; set; } // When it happened
+    public decimal BalanceBefore { get; set; } // For opening balance calc
+    public string? Description { get; set; } // Optional but useful
+}

@@ -1,0 +1,25 @@
+﻿Test Case ID,Test Suite,Test Title,Preconditions,Test Steps,Expected Result,Priority,Test Type,Technique Used
+TC-TXN-001,Transaction Engine,Deposit valid amount,"Account 1001, Balance=500","1. Call Deposit(1001,200.00)","Balance=700.00, Transaction logged",High,Positive,EP
+TC-TXN-002,Transaction Engine,Withdraw valid amount,"Account 1001, Balance=500","1. Call Withdraw(1001,200.00)","Balance=300.00, Transaction logged",High,Positive,EP
+TC-TXN-003,Transaction Engine,Transfer valid between accounts,"Acc1001=1000, Acc1002=0","1. Call Transfer(1001,1002,300.00)","1001=700.00,1002=300.00",High,Positive,EP
+TC-TXN-004,Transaction Engine,Deposit minimum amount,"Account 1001,Balance=0","1. Call Deposit(1001,0.01)","Balance=0.01",Medium,Positive,EP
+TC-TXN-005,Transaction Engine,Withdraw full balance,"Account 1001,Balance=500","1. Call Withdraw(1001,500.00)","Balance=0.00",Medium,Positive,EP
+TC-TXN-006,Transaction Engine,Transfer with exact fee covered,"Acc1001=500, Fee=10","1. Call Transfer(1001,1002,490.00)","1001=0.00,1002=490.00",Medium,Positive,Decision Table
+TC-TXN-007,Transaction Engine,Multiple deposits sequence,"Account 1001,Balance=0","1. Deposit 100; 2. Deposit 200","Balance=300.00",Medium,Positive,EP
+TC-TXN-008,Transaction Engine,Query transaction history,"Account 1001 has 3 txns","1. Call GetTransactionHistory(1001)","Returns list of 3 transactions",Medium,Positive,EP
+TC-TXN-009,Transaction Engine,Withdraw with cents,"Account 1001, Balance=100.50","1. Call Withdraw(1001,50.25)","Balance=50.25",Low,Positive,EP
+TC-TXN-010,Transaction Engine,Transfer same amount both ways,"Acc1001=500,Acc1002=500","1. Transfer 100 each way","Balances unchanged",Low,Positive,EP
+TC-TXN-011,Transaction Engine,DecisionTable_AllTrue_Approve,"Balance sufficient, Active, WithinLimit","1. Withdraw","Approved",High,Positive,Decision Table
+TC-TXN-012,Transaction Engine,DecisionTable_NotActive_Reject,"Inactive account","1. Withdraw","Rejected",High,Negative,Decision Table
+TC-TXN-013,Transaction Engine,DecisionTable_LimitExceeded_Reject,"Daily limit exceeded","1. Withdraw","Rejected",High,Negative,Decision Table
+TC-TXN-014,Transaction Engine,Deposit negative amount rejected,"Account exists","1. Call Deposit(-100)","Failure: invalid amount",High,Negative,EP
+TC-TXN-015,Transaction Engine,Withdraw negative amount rejected,"Account exists","1. Call Withdraw(-50)","Failure: invalid amount",High,Negative,EP
+TC-TXN-016,Transaction Engine,Transfer to same account rejected,"Acc1001 exists","1. Call Transfer(1001,1001,100)","Failure: cannot transfer to same account",High,Negative,EP
+TC-TXN-017,Transaction Engine,Transfer to non-existent account rejected,"Acc1001 exists","1. Call Transfer(1001,9999,100)","Failure: dest not found",High,Negative,EP
+TC-TXN-018,Transaction Engine,Withdraw from closed account rejected,"Account closed","1. Call Withdraw","Failure: account not active",High,Negative,EP
+TC-TXN-019,Transaction Engine,Deposit zero rejected,"Account exists","1. Call Deposit(0)","Failure: amount must be >0",Medium,Negative,BVA
+TC-TXN-020,Transaction Engine,Withdraw exact balance boundary,"Account Balance=500","1. Call Withdraw(500)","Balance=0.00",High,Boundary,BVA
+TC-TXN-021,Transaction Engine,Withdraw over boundary rejected,"Account Balance=500","1. Call Withdraw(500.01)","Failure: insufficient funds",High,Boundary,BVA
+TC-TXN-022,Transaction Engine,Transfer amount+fee equals balance,"Acc1001=510,Fee=10","1. Transfer(1001,1002,500)","Balance=0.00",Medium,Boundary,BVA
+TC-TXN-023,Transaction Engine,Reversal within window succeeds,"Completed deposit within reversal window","1. Call ReverseTransaction(ref)","Reversal succeeds and balances adjusted",High,Positive,EP
+TC-TXN-024,Transaction Engine,Reversal outside window rejected,"Completed old txn","1. Call ReverseTransaction(ref)","Failure: reversal window expired",High,Negative,EP

@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <EditorConfigFiles Remove="C:\Users\belin\Downloads\Software Testing Simulation Project %28WIL%29 2\Software Testing Simulation Project %28WIL%29\BankCoreSolution\BankCore.Core\Models\.editorconfig" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\belin\Downloads\Software Testing Simulation Project (WIL) 2\Software Testing Simulation Project (WIL)\BankCoreSolution\BankCore.Core\Models\.editorconfig" />
+  </ItemGroup>
+</Project>

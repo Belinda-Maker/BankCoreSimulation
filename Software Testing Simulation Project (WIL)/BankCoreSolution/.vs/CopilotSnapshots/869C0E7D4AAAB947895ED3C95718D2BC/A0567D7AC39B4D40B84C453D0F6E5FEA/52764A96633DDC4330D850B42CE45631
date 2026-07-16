@@ -1,0 +1,7 @@
+﻿namespace BankCore.Core.Interfaces;
+
+public interface IReportingService
+{
+   
+    void GenerateMonthlyReport(int month, int year);
+}

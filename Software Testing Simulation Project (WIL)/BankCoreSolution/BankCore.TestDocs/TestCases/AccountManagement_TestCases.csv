@@ -1,0 +1,19 @@
+Test Case ID,Test Suite,Test Title,Preconditions,Test Steps,Expected Result,Priority,Test Type,Technique Used
+TC-ACCT-001,Account Management,Create savings account with valid deposit,"No account exists","1. Call CreateAccount(Type=Savings,Balance=1000.00)","Account created, Status=Active, Balance=1000.00",High,Positive,EP
+TC-ACCT-002,Account Management,Create current account minimum deposit,"No account exists","1. Call CreateAccount(Type=Current,Balance=500.00)","Account created, Status=Active, Balance=500.00",High,Positive,EP
+TC-ACCT-003,Account Management,Update owner name,"Account exists","1. Call UpdateAccount(Name=\"John Doe\")","Name updated successfully",Medium,Positive,EP
+TC-ACCT-004,Account Management,Get account by id returns correct details,"Account ID 1001 exists","1. Call GetAccount(1001)","Returns correct account details",High,Positive,EP
+TC-ACCT-005,Account Management,Close account with zero balance,"Account exists Balance=0, Status=Active","1. Call CloseAccount()","Status=Closed",High,Positive,EP
+TC-ACCT-006,Account Management,Create account with minimal positive deposit,"No account exists","1. Call CreateAccount(Balance=0.01)","Account created",Medium,Positive,EP
+TC-ACCT-007,Account Management,Get all active accounts returns list,"3 active accounts exist","1. Call GetAllActiveAccounts()","Return list of 3 accounts",Medium,Positive,EP
+TC-ACCT-008,Account Management,Reactivate dormant account,"Account exists, Status= Dormant","1. Call ReactivateAccount()","Status=Active",Medium,Positive,State Transition
+TC-ACCT-009,Account Management,Create account negative balance rejected,"No account exists","1. Call CreateAccount(Balance=-100)","ArgumentException: Balance must be >= 0",High,Negative,EP
+TC-ACCT-010,Account Management,Create duplicate account id rejected,"Account ID 1001 exists","1. Call CreateAccount(AccountID=1001)","InvalidOperationException: Duplicate ID",High,Negative,EP
+TC-ACCT-011,Account Management,Close already closed account rejected,"Account exists, Status=Closed","1. Call CloseAccount()","InvalidOperationException: Already closed",High,Negative,EP
+TC-ACCT-012,Account Management,Update non-existent account returns not found,"Account ID 9999 does not exist","1. Call UpdateAccount(9999)","AccountNotFound",High,Negative,EP
+TC-ACCT-013,Account Management,Close account with negative balance rejected,"Account exists, Balance=-50","1. Call CloseAccount()","InvalidOperationException: Negative balance",High,Negative,EP
+TC-ACCT-014,Account Management,Create account with empty owner name rejected,"No account exists","1. Call CreateAccount(Name=\"\")","ArgumentException: Name required",High,Negative,EP
+TC-ACCT-015,Account Management,Boundary create with zero deposit,"No account exists","1. Call CreateAccount(Balance=0.00)","Account created",High,Boundary,BVA Lower
+TC-ACCT-016,Account Management,Boundary create with tiny deposit,"No account exists","1. Call CreateAccount(Balance=0.01)","Account created or allowed per rules",High,Boundary,BVA Lower+1
+TC-ACCT-017,Account Management,Boundary create high amount rejected,"No account exists","1. Call CreateAccount(Balance=1000000)","ArgumentException: Exceeds max limit",Medium,Boundary,BVA Upper+1
+TC-ACCT-018,Account Management,Boundary create near upper limit,"No account exists","1. Call CreateAccount(Balance=999999.99)yes","Account created",Medium,Boundary,BVA Upper

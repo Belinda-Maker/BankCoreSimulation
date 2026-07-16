@@ -1,0 +1,21 @@
+Test Case ID,Test Suite,Test Title,Preconditions,Test Steps,Expected Result,Actual Result,Pass/Fail,Defect Reference,Priority,Test Type,Technique Used
+TC-LOAN-001,Loan Processing,Apply valid loan,Customer active,KYC done,Call ApplyForLoan(accountId, Personal, 10000, 24, 0.12, ...),Loan created with Pending status,, , ,High,Positive,EP
+TC-LOAN-002,Loan Processing,Approve loan by reference,Loan exists in Pending state,Call ApproveLoan(loanRef, approver),Loan status=Approved,ApprovalDate set,, , ,High,Positive,State Transition
+TC-LOAN-003,Loan Processing,Reject loan with reason,Loan exists in Pending state,Call RejectLoan(loanRef, "Insufficient credit", reviewer),Loan status=Rejected,Reason recorded,, , ,High,Negative,State Transition
+TC-LOAN-004,Loan Processing,Calculate PMT 12 months,Loan with principal 10000, rate 12%, term 12,Call ApplyForLoan overload or CalculatePMT,MonthlyInstalment~=888.49,, , ,High,Positive,EP
+TC-LOAN-005,Loan Processing,Generate repayment schedule,Loan active with PMT set,Call GenerateRepaymentSchedule(loanRef),Installment list length = TermMonths, sums reconcile,, , ,High,Positive,EP
+TC-LOAN-006,Loan Processing,Process repayment partial,Loan active,Call ProcessRepayment(loanRef, amount),OutstandingBalance reduced,Status unchanged if >0,, , ,Medium,Positive,EP
+TC-LOAN-007,Loan Processing,Process repayment full payoff,Loan active,Call ProcessRepayment(loanRef, balance),OutstandingBalance=0,Status=PaidOff,, , ,High,Positive,Boundary
+TC-LOAN-008,Loan Processing,Settlement amount equals balance,Loan active,Call CalculateSettlementAmount(loanRef),Returns outstanding balance,, , ,Medium,Positive,EP
+TC-LOAN-009,Loan Processing,Apply negative principal rejected,Customer active,Call ApplyForLoan(... principal=-100),ArgumentException or failure,, , ,High,Negative,EG
+TC-LOAN-010,Loan Processing,Zero term rejected,Customer active,Call ApplyForLoan(... term=0),ArgumentException or failure,, , ,High,Negative,EG
+TC-LOAN-011,Loan Processing,Approve non-existent loan fails,No such loan,Call ApproveLoan("X"),Failure: Loan not found,, , ,Medium,Negative,EG
+TC-LOAN-012,Loan Processing,Reject already approved loan invalid,Loan status=Approved,Call RejectLoan(loanRef,...),InvalidOperation or failure,, , ,Medium,Negative,State Transition
+TC-LOAN-013,Loan Processing,Term 360 months boundary,Principal=100000,Term=360,ApplyForLoan(...),PMT reasonable and stable,, , ,Medium,Boundary,BVA
+TC-LOAN-014,Loan Processing,Rate 0% PMT exact,Principal=1200,Rate=0,Term=12,ApplyForLoan(...),PMT=100.00,, , ,Medium,Boundary,BVA
+TC-LOAN-015,Loan Processing,Late payments move to arrears,Loan active,Miss payments for 90 days,Run ArrearsJob(),Status=Arrears,, , ,Medium,Negative,State Transition
+TC-LOAN-016,Loan Processing,Close loan with positive balance invalid,Loan active Balance>0,Call CloseLoan(loanId),InvalidOperationException or Failure,, , ,Medium,Negative,EG
+TC-LOAN-017,Loan Processing,Apply extremely large loan,Principal=1e9,Rate=0.06,Term=360,ApplyForLoan(...),No overflow,PMT reasonable,, , ,Low,Robustness,EG
+TC-LOAN-018,Loan Processing,Payment rounding final installment,Loan active,Simulate payments such that last payment adjusts,GenerateRepaymentSchedule(...),Last principal equals remaining balance,, , ,Medium,Boundary,BVA
+TC-LOAN-019,Loan Processing,Duplicate approval handled,Loan status=Approved,Call ApproveLoan(loanRef) twice,Second call returns failure or idempotent,, , ,Low,Negative,EG
+TC-LOAN-020,Loan Processing,Disbursement activates loan,Loan approved,Call DisburseLoan(loanRef),Loan status=Active,Balance set to principal,, , ,High,Positive,State Transition

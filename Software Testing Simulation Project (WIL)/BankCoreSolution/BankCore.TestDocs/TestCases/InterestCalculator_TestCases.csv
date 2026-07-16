@@ -1,0 +1,16 @@
+Test Case ID,Test Suite,Test Title,Preconditions,Test Steps,Expected Result,Actual Result,Pass/Fail,Defect Reference,Priority,Test Type,Technique Used
+TC-INT-001,Interest Calculator,Simple interest 1 month,Principal=1000,Rate=0.05,Months=1,Call SimpleInterest(1000,0.05,1),Interest=4.17,, , ,High,Positive,EP
+TC-INT-002,Interest Calculator,Simple interest 6 months,Principal=1000,Rate=0.05,Months=6,Call SimpleInterest(1000,0.05,6),Interest=25.00,, , ,High,Positive,EP
+TC-INT-003,Interest Calculator,Daily interest 30 days,Principal=1000,Rate=0.10,Days=30,Call DailyInterest(1000,0.10,30),Interest=8.22,, , ,High,Positive,EP
+TC-INT-004,Interest Calculator,Zero rate returns zero interest,Principal=1000,Rate=0.00,Months=12,Call SimpleInterest(1000,0.00,12),Interest=0.00,, , ,Medium,Positive,BVA
+TC-INT-005,Interest Calculator,Zero principal invalid,Principal=0,Rate=0.05,Months=1,Call SimpleInterest(0,0.05,1),ArgumentException thrown,, , ,Medium,Negative,EG
+TC-INT-006,Interest Calculator,Negative rate invalid,Principal=1000,Rate=-0.01,Months=1,Call SimpleInterest(1000,-0.01,1),ArgumentException thrown,, , ,High,Negative,EG
+TC-INT-007,Interest Calculator,Compound interest monthly 1 year,Principal=1000,Rate=0.05,Months=12,CompFreq=12,Call CompoundInterest(1000,0.05,12,12),Interest~51.16,, , ,High,Positive,EP
+TC-INT-008,Interest Calculator,Future value simple vs compound,Principal=1000,Rate=0.05,Months=6,Call FutureValue(1000,0.05,6,false) and FutureValue(...,true),Simple =~1025.00 Compound =~1025.26,, , ,Medium,Positive,Decision Table
+TC-INT-009,Interest Calculator,Effective annual rate monthly,Nominal=0.05,Freq=12,Call EffectiveAnnualRate(0.05,12),EAR~=0.051162,, , ,Low,Positive,EP
+TC-INT-010,Interest Calculator,Daily interest leap-year sensitivity,Principal=1000,Rate=0.10,Days=366,Call DailyInterest(1000,0.10,366),Interest~=100.27,, , ,Low,Boundary,BVA
+TC-INT-011,Interest Calculator,Compound frequency extremes daily vs annual,Principal=1000,Rate=0.05,Months=12,CompFreq=365 and 1,Call CompoundInterest(...),Compare outputs,, , ,Low,Positive,EP
+TC-INT-012,Interest Calculator,Precision rounding,Principal=1234.56,Rate=0.05,Months=10,Call SimpleInterest(...),Rounded to 2 decimals,, , ,Low,Boundary,BVA
+TC-INT-013,Interest Calculator,Months must be positive,Principal=1000,Rate=0.05,Months=0,Call SimpleInterest(...),ArgumentException thrown,, , ,High,Negative,EG
+TC-INT-014,Interest Calculator,Compound with zero frequency invalid,Principal=1000,Rate=0.05,Months=12,CompFreq=0,Call CompoundInterest(...),ArgumentException thrown,, , ,High,Negative,EP
+TC-INT-015,Interest Calculator,Very large principal stability,Principal=1000000000,Rate=0.10,Months=12,Call CompoundInterest(...),No overflow,reasonable result,, , ,Low,Robustness,EG

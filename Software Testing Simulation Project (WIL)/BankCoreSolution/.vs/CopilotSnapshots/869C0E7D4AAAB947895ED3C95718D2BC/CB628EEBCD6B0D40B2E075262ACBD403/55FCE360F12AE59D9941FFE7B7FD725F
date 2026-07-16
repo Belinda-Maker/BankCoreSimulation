@@ -1,0 +1,77 @@
+﻿using BankCore.Core.Interfaces;
+using BankCore.Core.Models;
+using System;
+using System.Collections.Generic;
+
+namespace BankCore.Core.Services;
+
+public class LoanService : ILoanService
+{
+    private readonly ILoanRepository _loanRepo;
+    private readonly IAccountRepository _accountRepo;
+    private readonly IValidationService _validationService;
+    private readonly IAuditService _auditService;
+
+    public LoanService(
+    ILoanRepository loanRepo,
+    IAccountRepository accountRepo,
+    IValidationService validationService,
+    IAuditService auditService)
+    {
+        _loanRepo = loanRepo;
+        _accountRepo = accountRepo;
+        _validationService = validationService;
+        _auditService = auditService;
+    }
+
+    public OperationResult<Loan> ApplyForLoan(LoanApplication application)
+    {
+        if (!_validationService.IsValidAmount(application.Amount))
+            return OperationResult<Loan>.Failure("Invalid loan amount");
+
+        var loan = new Loan
+        {
+            AccountId = application.AccountId,
+            Amount = application.Amount,
+            InterestRate = 10.5m,
+            TermMonths = application.TermMonths,
+            Status = LoanStatus.Pending,
+            ApplicationDate = DateTime.UtcNow
+        };
+
+        _loanRepo.Add(loan);
+        _auditService.Log("LoanApplication", application.AccountId.ToString(), $"Applied for {application.Amount}", loan.Id.ToString(), true, "");
+
+        return OperationResult<Loan>.Success(loan, "Loan application submitted");
+    }
+
+    public OperationResult<bool> ApproveLoan(int loanId)
+    {
+        var loan = _loanRepo.GetById(loanId);
+        if (loan == null) return OperationResult<bool>.Failure("Loan not found");
+
+        loan.Status = LoanStatus.Approved;
+        loan.ApprovalDate = DateTime.UtcNow;
+        _loanRepo.Update(loan);
+
+        return OperationResult<bool>.Success(true, "Loan approved");
+    }
+
+    public OperationResult<bool> RejectLoan(int loanId, string reason)
+    {
+        var loan = _loanRepo.GetById(loanId);
+        if (loan == null) return OperationResult<bool>.Failure("Loan not found");
+
+        loan.Status = LoanStatus.Rejected;
+        loan.RejectionReason = reason;
+        _loanRepo.Update(loan);
+
+        return OperationResult<bool>.Success(true, "Loan rejected");
+    }
+
+    public OperationResult<List<Loan>> GetUserLoans(int accountId)
+    {
+        var loans = _loanRepo.GetByAccountId(accountId);
+        return OperationResult<List<Loan>>.Success(loans);
+    }
+}

@@ -1,0 +1,1337 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\belin\\.copilot\\plans\\plan-phase-3-implementation-plan-automated-test-frameworks.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|MarkdownSecurePreview"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\belin\\.copilot\\plans\\plan-fix-remaining-build-and-test-errors.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|MarkdownSecurePreview"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\AccountManagement_TestCases.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankCore.TestDocs\\TestCases\\AccountManagement_TestCases.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BB5756-79DC-46AB-B993-C0C13A46E57B}|BankCore.Tests.xUnit\\BankCore.Tests.xUnit.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.tests.xunit\\transactionservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BB5756-79DC-46AB-B993-C0C13A46E57B}|BankCore.Tests.xUnit\\BankCore.Tests.xUnit.csproj|solutionrelative:bankcore.tests.xunit\\transactionservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}|BankCore.Tests.NUnit\\BankCore.Tests.NUnit.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.tests.nunit\\transcationservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}|BankCore.Tests.NUnit\\BankCore.Tests.NUnit.csproj|solutionrelative:bankcore.tests.nunit\\transcationservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{699B9AE9-6C1A-47D7-BBB4-9D9C2F77A78E}|BankCore.Tests.NSTest\\BankCore.Tests.MSTest.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.tests.nstest\\transactionservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{699B9AE9-6C1A-47D7-BBB4-9D9C2F77A78E}|BankCore.Tests.NSTest\\BankCore.Tests.MSTest.csproj|solutionrelative:bankcore.tests.nstest\\transactionservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}|BankCore.Tests.NUnit\\BankCore.Tests.NUnit.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.tests.nunit\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}|BankCore.Tests.NUnit\\BankCore.Tests.NUnit.csproj|solutionrelative:bankcore.tests.nunit\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BB5756-79DC-46AB-B993-C0C13A46E57B}|BankCore.Tests.xUnit\\BankCore.Tests.xUnit.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.tests.xunit\\bankcore.tests.xunit.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{72BB5756-79DC-46AB-B993-C0C13A46E57B}|BankCore.Tests.xUnit\\BankCore.Tests.xUnit.csproj|solutionrelative:bankcore.tests.xunit\\bankcore.tests.xunit.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BB5756-79DC-46AB-B993-C0C13A46E57B}|BankCore.Tests.xUnit\\BankCore.Tests.xUnit.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.tests.xunit\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BB5756-79DC-46AB-B993-C0C13A46E57B}|BankCore.Tests.xUnit\\BankCore.Tests.xUnit.csproj|solutionrelative:bankcore.tests.xunit\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{699B9AE9-6C1A-47D7-BBB4-9D9C2F77A78E}|BankCore.Tests.NSTest\\BankCore.Tests.MSTest.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.tests.nstest\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{699B9AE9-6C1A-47D7-BBB4-9D9C2F77A78E}|BankCore.Tests.NSTest\\BankCore.Tests.MSTest.csproj|solutionrelative:bankcore.tests.nstest\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\models\\accountstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\models\\accountstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\interfaces\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\interfaces\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\services\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\services\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\models\\accounttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\models\\accounttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\interfaces\\ivalidationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\interfaces\\ivalidationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\services\\validationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\services\\validationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\models\\accountstatement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\models\\accountstatement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\interfaces\\iservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\interfaces\\iservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\models\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\models\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\models\\.editorconfig||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\models\\.editorconfig||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\models\\transactiontype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\models\\transactiontype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\services\\reportingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\services\\reportingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\services\\loanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\services\\loanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\operationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\operationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\services\\auditservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\services\\auditservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\models\\loanapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\models\\loanapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\interfaces\\iloanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\interfaces\\iloanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\interfaces\\itransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\interfaces\\itransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\services\\interestcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\services\\interestcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\interfaces\\ireportingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\interfaces\\ireportingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\interfaces\\iinterestcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\interfaces\\iinterestcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\interfaces\\ipasswordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\interfaces\\ipasswordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\services\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\services\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\interfaces\\iauditrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\interfaces\\iauditrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\interfaces\\iauditservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\interfaces\\iauditservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|BankCore.App\\BankCore.App.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0003-0003-0003-000000000003}|BankCore.App\\BankCore.App.csproj|solutionrelative:bankcore.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\belin\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-929098609\\ReportingService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\models\\transactionstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\models\\transactionstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\services\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\services\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\interfaces\\isessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\interfaces\\isessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\models\\repaymentinstallment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\models\\repaymentinstallment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.core\\models\\repaymentresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|BankCore.Core\\BankCore.Core.csproj|solutionrelative:bankcore.core\\models\\repaymentresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}|BankCore.Tests.NUnit\\BankCore.Tests.NUnit.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.tests.nunit\\withdrawaltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}|BankCore.Tests.NUnit\\BankCore.Tests.NUnit.csproj|solutionrelative:bankcore.tests.nunit\\withdrawaltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BB5756-79DC-46AB-B993-C0C13A46E57B}|BankCore.Tests.xUnit\\BankCore.Tests.xUnit.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.tests.xunit\\interestcalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BB5756-79DC-46AB-B993-C0C13A46E57B}|BankCore.Tests.xUnit\\BankCore.Tests.xUnit.csproj|solutionrelative:bankcore.tests.xunit\\interestcalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BB5756-79DC-46AB-B993-C0C13A46E57B}|BankCore.Tests.xUnit\\BankCore.Tests.xUnit.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.tests.xunit\\loanprocessingtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BB5756-79DC-46AB-B993-C0C13A46E57B}|BankCore.Tests.xUnit\\BankCore.Tests.xUnit.csproj|solutionrelative:bankcore.tests.xunit\\loanprocessingtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BB5756-79DC-46AB-B993-C0C13A46E57B}|BankCore.Tests.xUnit\\BankCore.Tests.xUnit.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.tests.xunit\\transactionenginedecisiontabletests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BB5756-79DC-46AB-B993-C0C13A46E57B}|BankCore.Tests.xUnit\\BankCore.Tests.xUnit.csproj|solutionrelative:bankcore.tests.xunit\\transactionenginedecisiontabletests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.MSTest\\TestDataHelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankCore.Tests.MSTest\\TestDataHelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.MSTest\\AccountUpdateTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankCore.Tests.MSTest\\AccountUpdateTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.MSTest\\AccountClosureTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankCore.Tests.MSTest\\AccountClosureTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.MSTest\\AccountQueryTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankCore.Tests.MSTest\\AccountQueryTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.MSTest\\AccountCreationTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankCore.Tests.MSTest\\AccountCreationTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.MSTest\\AccountManagementFullTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankCore.Tests.MSTest\\AccountManagementFullTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\Authentication_TestCases.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankCore.TestDocs\\TestCases\\Authentication_TestCases.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.MSTest\\AuthenticationFullTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankCore.Tests.MSTest\\AuthenticationFullTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\TransactionEngine_TestCases.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankCore.TestDocs\\TestCases\\TransactionEngine_TestCases.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}|BankCore.Tests.NUnit\\BankCore.Tests.NUnit.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.tests.nunit\\deposittests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}|BankCore.Tests.NUnit\\BankCore.Tests.NUnit.csproj|solutionrelative:bankcore.tests.nunit\\deposittests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}|BankCore.Tests.NUnit\\BankCore.Tests.NUnit.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.tests.nunit\\transfertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}|BankCore.Tests.NUnit\\BankCore.Tests.NUnit.csproj|solutionrelative:bankcore.tests.nunit\\transfertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}|BankCore.Tests.NUnit\\BankCore.Tests.NUnit.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.tests.nunit\\reversaltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}|BankCore.Tests.NUnit\\BankCore.Tests.NUnit.csproj|solutionrelative:bankcore.tests.nunit\\reversaltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}|BankCore.Tests.NUnit\\BankCore.Tests.NUnit.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.tests.nunit\\audittrailtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}|BankCore.Tests.NUnit\\BankCore.Tests.NUnit.csproj|solutionrelative:bankcore.tests.nunit\\audittrailtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BB5756-79DC-46AB-B993-C0C13A46E57B}|BankCore.Tests.xUnit\\BankCore.Tests.xUnit.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.tests.xunit\\interestcalculatoradditionaltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BB5756-79DC-46AB-B993-C0C13A46E57B}|BankCore.Tests.xUnit\\BankCore.Tests.xUnit.csproj|solutionrelative:bankcore.tests.xunit\\interestcalculatoradditionaltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\InterestCalculator_TestCases.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankCore.TestDocs\\TestCases\\InterestCalculator_TestCases.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\LoanProcessing_TestCases.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankCore.TestDocs\\TestCases\\LoanProcessing_TestCases.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\ReportingEngine_TestCases.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankCore.TestDocs\\TestCases\\ReportingEngine_TestCases.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\ValidationLibrary_TestCases.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankCore.TestDocs\\TestCases\\ValidationLibrary_TestCases.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TraceabilityMatrix.xlsx||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankCore.TestDocs\\TraceabilityMatrix.xlsx||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TraceabilityMatrix.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankCore.TestDocs\\TraceabilityMatrix.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BB5756-79DC-46AB-B993-C0C13A46E57B}|BankCore.Tests.xUnit\\BankCore.Tests.xUnit.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.tests.xunit\\loanservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BB5756-79DC-46AB-B993-C0C13A46E57B}|BankCore.Tests.xUnit\\BankCore.Tests.xUnit.csproj|solutionrelative:bankcore.tests.xunit\\loanservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{699B9AE9-6C1A-47D7-BBB4-9D9C2F77A78E}|BankCore.Tests.NSTest\\BankCore.Tests.MSTest.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.tests.nstest\\testdatahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{699B9AE9-6C1A-47D7-BBB4-9D9C2F77A78E}|BankCore.Tests.NSTest\\BankCore.Tests.MSTest.csproj|solutionrelative:bankcore.tests.nstest\\testdatahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{699B9AE9-6C1A-47D7-BBB4-9D9C2F77A78E}|BankCore.Tests.NSTest\\BankCore.Tests.MSTest.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.tests.nstest\\accountcreationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{699B9AE9-6C1A-47D7-BBB4-9D9C2F77A78E}|BankCore.Tests.NSTest\\BankCore.Tests.MSTest.csproj|solutionrelative:bankcore.tests.nstest\\accountcreationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\Phase3_GapAnalysis.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankCore.TestDocs\\TestCases\\Phase3_GapAnalysis.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}|BankCore.Tests.NUnit\\BankCore.Tests.NUnit.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.tests.nunit\\reportingservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}|BankCore.Tests.NUnit\\BankCore.Tests.NUnit.csproj|solutionrelative:bankcore.tests.nunit\\reportingservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}|BankCore.Tests.NUnit\\BankCore.Tests.NUnit.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.tests.nunit\\transactiondecisiontabletests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B61FF9F-45E3-4CCC-AB86-F1F873051D77}|BankCore.Tests.NUnit\\BankCore.Tests.NUnit.csproj|solutionrelative:bankcore.tests.nunit\\transactiondecisiontabletests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BB5756-79DC-46AB-B993-C0C13A46E57B}|BankCore.Tests.xUnit\\BankCore.Tests.xUnit.csproj|c:\\users\\belin\\downloads\\software testing simulation project (wil) 2\\software testing simulation project (wil)\\bankcoresolution\\bankcore.tests.xunit\\loanstatetransitiontests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BB5756-79DC-46AB-B993-C0C13A46E57B}|BankCore.Tests.xUnit\\BankCore.Tests.xUnit.csproj|solutionrelative:bankcore.tests.xunit\\loanstatetransitiontests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "TransactionDecisionTableTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NUnit\\TransactionDecisionTableTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.NUnit\\TransactionDecisionTableTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NUnit\\TransactionDecisionTableTests.cs",
+              "RelativeToolTip": "BankCore.Tests.NUnit\\TransactionDecisionTableTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T15:51:22.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "ReportingServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NUnit\\ReportingServiceTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.NUnit\\ReportingServiceTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NUnit\\ReportingServiceTests.cs",
+              "RelativeToolTip": "BankCore.Tests.NUnit\\ReportingServiceTests.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAABBwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T15:21:50.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "Phase3_GapAnalysis.csv",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\Phase3_GapAnalysis.csv",
+              "RelativeDocumentMoniker": "BankCore.TestDocs\\TestCases\\Phase3_GapAnalysis.csv",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\Phase3_GapAnalysis.csv",
+              "RelativeToolTip": "BankCore.TestDocs\\TestCases\\Phase3_GapAnalysis.csv",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
+              "WhenOpened": "2026-07-11T15:15:10.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "AccountCreationTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NSTest\\AccountCreationTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.NSTest\\AccountCreationTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NSTest\\AccountCreationTests.cs",
+              "RelativeToolTip": "BankCore.Tests.NSTest\\AccountCreationTests.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAIBJwGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T15:06:14.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "plan-phase-3-implementation-plan-automated-test-frameworks.md [Preview]",
+              "DocumentMoniker": "C:\\Users\\belin\\.copilot\\plans\\plan-phase-3-implementation-plan-automated-test-frameworks.md",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\.copilot\\plans\\plan-phase-3-implementation-plan-automated-test-frameworks.md",
+              "ToolTip": "C:\\Users\\belin\\.copilot\\plans\\plan-phase-3-implementation-plan-automated-test-frameworks.md [Preview]",
+              "RelativeToolTip": "..\\..\\..\\..\\.copilot\\plans\\plan-phase-3-implementation-plan-automated-test-frameworks.md [Preview]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-07-11T14:45:01.476Z",
+              "EditorCaption": " [Preview]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "LoanStateTransitionTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.xUnit\\LoanStateTransitionTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.xUnit\\LoanStateTransitionTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.xUnit\\LoanStateTransitionTests.cs",
+              "RelativeToolTip": "BankCore.Tests.xUnit\\LoanStateTransitionTests.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAIBJwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T16:03:14.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "ReportingEngine_TestCases.csv",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\ReportingEngine_TestCases.csv",
+              "RelativeDocumentMoniker": "BankCore.TestDocs\\TestCases\\ReportingEngine_TestCases.csv",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\ReportingEngine_TestCases.csv",
+              "RelativeToolTip": "BankCore.TestDocs\\TestCases\\ReportingEngine_TestCases.csv",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAACzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
+              "WhenOpened": "2026-07-10T19:36:29.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "LoanProcessing_TestCases.csv",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\LoanProcessing_TestCases.csv",
+              "RelativeDocumentMoniker": "BankCore.TestDocs\\TestCases\\LoanProcessing_TestCases.csv",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\LoanProcessing_TestCases.csv",
+              "RelativeToolTip": "BankCore.TestDocs\\TestCases\\LoanProcessing_TestCases.csv",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAACwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
+              "WhenOpened": "2026-07-10T19:36:14.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "InterestCalculator_TestCases.csv",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\InterestCalculator_TestCases.csv",
+              "RelativeDocumentMoniker": "BankCore.TestDocs\\TestCases\\InterestCalculator_TestCases.csv",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\InterestCalculator_TestCases.csv",
+              "RelativeToolTip": "BankCore.TestDocs\\TestCases\\InterestCalculator_TestCases.csv",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAC2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
+              "WhenOpened": "2026-07-10T19:35:49.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "InterestCalculatorAdditionalTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.xUnit\\InterestCalculatorAdditionalTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.xUnit\\InterestCalculatorAdditionalTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.xUnit\\InterestCalculatorAdditionalTests.cs",
+              "RelativeToolTip": "BankCore.Tests.xUnit\\InterestCalculatorAdditionalTests.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAMBkwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T18:53:50.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "plan-fix-remaining-build-and-test-errors.md [Preview]",
+              "DocumentMoniker": "C:\\Users\\belin\\.copilot\\plans\\plan-fix-remaining-build-and-test-errors.md",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\.copilot\\plans\\plan-fix-remaining-build-and-test-errors.md",
+              "ToolTip": "C:\\Users\\belin\\.copilot\\plans\\plan-fix-remaining-build-and-test-errors.md [Preview]",
+              "RelativeToolTip": "..\\..\\..\\..\\.copilot\\plans\\plan-fix-remaining-build-and-test-errors.md [Preview]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-07-07T21:40:36.799Z",
+              "EditorCaption": " [Preview]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "TestDataHelper.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NSTest\\TestDataHelper.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.NSTest\\TestDataHelper.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NSTest\\TestDataHelper.cs",
+              "RelativeToolTip": "BankCore.Tests.NSTest\\TestDataHelper.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAEBVwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T14:39:10.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "LoanServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.xUnit\\LoanServiceTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.xUnit\\LoanServiceTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.xUnit\\LoanServiceTests.cs",
+              "RelativeToolTip": "BankCore.Tests.xUnit\\LoanServiceTests.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAABBwJkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T19:44:32.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "TraceabilityMatrix.csv",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TraceabilityMatrix.csv",
+              "RelativeDocumentMoniker": "BankCore.TestDocs\\TraceabilityMatrix.csv",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TraceabilityMatrix.csv",
+              "RelativeToolTip": "BankCore.TestDocs\\TraceabilityMatrix.csv",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
+              "WhenOpened": "2026-07-10T19:38:32.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "TraceabilityMatrix.xlsx",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TraceabilityMatrix.xlsx",
+              "RelativeDocumentMoniker": "BankCore.TestDocs\\TraceabilityMatrix.xlsx",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TraceabilityMatrix.xlsx",
+              "RelativeToolTip": "BankCore.TestDocs\\TraceabilityMatrix.xlsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
+              "WhenOpened": "2026-07-10T19:37:04.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "ValidationLibrary_TestCases.csv",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\ValidationLibrary_TestCases.csv",
+              "RelativeDocumentMoniker": "BankCore.TestDocs\\TestCases\\ValidationLibrary_TestCases.csv",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\ValidationLibrary_TestCases.csv",
+              "RelativeToolTip": "BankCore.TestDocs\\TestCases\\ValidationLibrary_TestCases.csv",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAACvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
+              "WhenOpened": "2026-07-10T19:36:47.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "TransactionEngine_TestCases.csv",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\TransactionEngine_TestCases.csv",
+              "RelativeDocumentMoniker": "BankCore.TestDocs\\TestCases\\TransactionEngine_TestCases.csv",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\TransactionEngine_TestCases.csv",
+              "RelativeToolTip": "BankCore.TestDocs\\TestCases\\TransactionEngine_TestCases.csv",
+              "ViewState": "AgIAABgAAAAAAAAAAABBwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
+              "WhenOpened": "2026-07-09T21:34:30.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "DepositTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NUnit\\DepositTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.NUnit\\DepositTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NUnit\\DepositTests.cs",
+              "RelativeToolTip": "BankCore.Tests.NUnit\\DepositTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T21:35:06.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "TransferTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NUnit\\TransferTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.NUnit\\TransferTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NUnit\\TransferTests.cs",
+              "RelativeToolTip": "BankCore.Tests.NUnit\\TransferTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T21:40:20.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountManagement_TestCases.csv",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\AccountManagement_TestCases.csv",
+              "RelativeDocumentMoniker": "BankCore.TestDocs\\TestCases\\AccountManagement_TestCases.csv",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\AccountManagement_TestCases.csv",
+              "RelativeToolTip": "BankCore.TestDocs\\TestCases\\AccountManagement_TestCases.csv",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAACtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
+              "WhenOpened": "2026-07-09T21:12:13.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "AuditTrailTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NUnit\\AuditTrailTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.NUnit\\AuditTrailTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NUnit\\AuditTrailTests.cs",
+              "RelativeToolTip": "BankCore.Tests.NUnit\\AuditTrailTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T21:57:04.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "ReversalTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NUnit\\ReversalTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.NUnit\\ReversalTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NUnit\\ReversalTests.cs",
+              "RelativeToolTip": "BankCore.Tests.NUnit\\ReversalTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T21:41:26.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TransactionServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.xUnit\\TransactionServiceTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.xUnit\\TransactionServiceTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.xUnit\\TransactionServiceTests.cs",
+              "RelativeToolTip": "BankCore.Tests.xUnit\\TransactionServiceTests.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T15:49:13.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "WithdrawalTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NUnit\\WithdrawalTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.NUnit\\WithdrawalTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NUnit\\WithdrawalTests.cs",
+              "RelativeToolTip": "BankCore.Tests.NUnit\\WithdrawalTests.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T19:43:26.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "InterestCalculatorTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.xUnit\\InterestCalculatorTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.xUnit\\InterestCalculatorTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.xUnit\\InterestCalculatorTests.cs",
+              "RelativeToolTip": "BankCore.Tests.xUnit\\InterestCalculatorTests.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAIBQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T19:44:22.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "LoanProcessingTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.xUnit\\LoanProcessingTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.xUnit\\LoanProcessingTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.xUnit\\LoanProcessingTests.cs",
+              "RelativeToolTip": "BankCore.Tests.xUnit\\LoanProcessingTests.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T19:44:42.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "AuthenticationFullTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.MSTest\\AuthenticationFullTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.MSTest\\AuthenticationFullTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.MSTest\\AuthenticationFullTests.cs",
+              "RelativeToolTip": "BankCore.Tests.MSTest\\AuthenticationFullTests.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAIBJwHUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T21:12:45.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Authentication_TestCases.csv",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\Authentication_TestCases.csv",
+              "RelativeDocumentMoniker": "BankCore.TestDocs\\TestCases\\Authentication_TestCases.csv",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.TestDocs\\TestCases\\Authentication_TestCases.csv",
+              "RelativeToolTip": "BankCore.TestDocs\\TestCases\\Authentication_TestCases.csv",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAACNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
+              "WhenOpened": "2026-07-09T21:12:28.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "AccountManagementFullTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.MSTest\\AccountManagementFullTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.MSTest\\AccountManagementFullTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.MSTest\\AccountManagementFullTests.cs",
+              "RelativeToolTip": "BankCore.Tests.MSTest\\AccountManagementFullTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T21:02:49.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "AccountCreationTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.MSTest\\AccountCreationTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.MSTest\\AccountCreationTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.MSTest\\AccountCreationTests.cs",
+              "RelativeToolTip": "BankCore.Tests.MSTest\\AccountCreationTests.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T20:23:25.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "AccountQueryTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.MSTest\\AccountQueryTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.MSTest\\AccountQueryTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.MSTest\\AccountQueryTests.cs",
+              "RelativeToolTip": "BankCore.Tests.MSTest\\AccountQueryTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T20:12:08.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "AccountClosureTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.MSTest\\AccountClosureTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.MSTest\\AccountClosureTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.MSTest\\AccountClosureTests.cs",
+              "RelativeToolTip": "BankCore.Tests.MSTest\\AccountClosureTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T20:11:21.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "AccountUpdateTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.MSTest\\AccountUpdateTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.MSTest\\AccountUpdateTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.MSTest\\AccountUpdateTests.cs",
+              "RelativeToolTip": "BankCore.Tests.MSTest\\AccountUpdateTests.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAIBJwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T20:10:54.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "TestDataHelper.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.MSTest\\TestDataHelper.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.MSTest\\TestDataHelper.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.MSTest\\TestDataHelper.cs",
+              "RelativeToolTip": "BankCore.Tests.MSTest\\TestDataHelper.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T20:10:27.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "TransactionEngineDecisionTableTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.xUnit\\TransactionEngineDecisionTableTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.xUnit\\TransactionEngineDecisionTableTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.xUnit\\TransactionEngineDecisionTableTests.cs",
+              "RelativeToolTip": "BankCore.Tests.xUnit\\TransactionEngineDecisionTableTests.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T19:50:13.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.xUnit\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.xUnit\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.xUnit\\UnitTest1.cs",
+              "RelativeToolTip": "BankCore.Tests.xUnit\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T15:33:20.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BankCore.Tests.xUnit.csproj",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.xUnit\\BankCore.Tests.xUnit.csproj",
+              "RelativeDocumentMoniker": "BankCore.Tests.xUnit\\BankCore.Tests.xUnit.csproj",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.xUnit\\BankCore.Tests.xUnit.csproj",
+              "RelativeToolTip": "BankCore.Tests.xUnit\\BankCore.Tests.xUnit.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-08T15:33:44.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TransactionServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NSTest\\TransactionServiceTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.NSTest\\TransactionServiceTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NSTest\\TransactionServiceTests.cs",
+              "RelativeToolTip": "BankCore.Tests.NSTest\\TransactionServiceTests.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA5wCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T15:41:36.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TranscationServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NUnit\\TranscationServiceTests.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.NUnit\\TranscationServiceTests.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NUnit\\TranscationServiceTests.cs",
+              "RelativeToolTip": "BankCore.Tests.NUnit\\TranscationServiceTests.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA5wCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T15:46:16.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "RepaymentInstallment.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\RepaymentInstallment.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Models\\RepaymentInstallment.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\RepaymentInstallment.cs",
+              "RelativeToolTip": "BankCore.Core\\Models\\RepaymentInstallment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T21:43:50.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Services\\AuthService.cs",
+              "RelativeToolTip": "BankCore.Core\\Services\\AuthService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAIBQwFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T21:43:22.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NUnit\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.NUnit\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NUnit\\UnitTest1.cs",
+              "RelativeToolTip": "BankCore.Tests.NUnit\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T21:32:15.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "RepaymentResult.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\RepaymentResult.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Models\\RepaymentResult.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\RepaymentResult.cs",
+              "RelativeToolTip": "BankCore.Core\\Models\\RepaymentResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T21:43:58.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Loan.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\Loan.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Models\\Loan.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\Loan.cs",
+              "RelativeToolTip": "BankCore.Core\\Models\\Loan.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAABYwA4AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T18:07:53.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Test1.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NSTest\\Test1.cs",
+              "RelativeDocumentMoniker": "BankCore.Tests.NSTest\\Test1.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Tests.NSTest\\Test1.cs",
+              "RelativeToolTip": "BankCore.Tests.NSTest\\Test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T15:35:33.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Session.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\Session.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Models\\Session.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\Session.cs",
+              "RelativeToolTip": "BankCore.Core\\Models\\Session.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAIBIwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T21:14:05.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "BankCore.Core\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAIBIwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T21:32:01.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\User.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\User.cs",
+              "RelativeToolTip": "BankCore.Core\\Models\\User.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAABQwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T21:13:49.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ISessionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\ISessionRepository.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Interfaces\\ISessionRepository.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\ISessionRepository.cs",
+              "RelativeToolTip": "BankCore.Core\\Interfaces\\ISessionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T21:06:47.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "BankCore.Core\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T21:06:28.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AccountService.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Services\\AccountService.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Services\\AccountService.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Services\\AccountService.cs",
+              "RelativeToolTip": "BankCore.Core\\Services\\AccountService.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAYwDQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T19:10:27.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "TransactionStatus.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\TransactionStatus.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Models\\TransactionStatus.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\TransactionStatus.cs",
+              "RelativeToolTip": "BankCore.Core\\Models\\TransactionStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T19:44:28.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "TransactionService.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Services\\TransactionService.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Services\\TransactionService.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Services\\TransactionService.cs",
+              "RelativeToolTip": "BankCore.Core\\Services\\TransactionService.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAIBZwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T20:07:40.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AccountStatus.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\AccountStatus.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Models\\AccountStatus.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\AccountStatus.cs",
+              "RelativeToolTip": "BankCore.Core\\Models\\AccountStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T18:56:44.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ValidationService.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Services\\ValidationService.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Services\\ValidationService.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Services\\ValidationService.cs",
+              "RelativeToolTip": "BankCore.Core\\Services\\ValidationService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAEBgwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T15:49:28.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IValidationService.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\IValidationService.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Interfaces\\IValidationService.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\IValidationService.cs",
+              "RelativeToolTip": "BankCore.Core\\Interfaces\\IValidationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T16:32:30.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AccountType.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\AccountType.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Models\\AccountType.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\AccountType.cs",
+              "RelativeToolTip": "BankCore.Core\\Models\\AccountType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T18:12:21.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Services\\Account.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Services\\Account.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Services\\Account.cs",
+              "RelativeToolTip": "BankCore.Core\\Services\\Account.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAABQwA4AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T18:03:19.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IAccountRepository.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\IAccountRepository.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Interfaces\\IAccountRepository.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\IAccountRepository.cs",
+              "RelativeToolTip": "BankCore.Core\\Interfaces\\IAccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T16:16:17.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AccountStatement.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\AccountStatement.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Models\\AccountStatement.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\AccountStatement.cs",
+              "RelativeToolTip": "BankCore.Core\\Models\\AccountStatement.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAIBQwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T17:53:02.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IServices.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\IServices.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Interfaces\\IServices.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\IServices.cs",
+              "RelativeToolTip": "BankCore.Core\\Interfaces\\IServices.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAIBJwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T15:38:36.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Enum.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\Enum.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Models\\Enum.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\Enum.cs",
+              "RelativeToolTip": "BankCore.Core\\Models\\Enum.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAABRwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T18:39:06.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Models\\Transaction.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\Transaction.cs",
+              "RelativeToolTip": "BankCore.Core\\Models\\Transaction.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAABQwBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T18:05:49.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ReportingService.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Services\\ReportingService.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Services\\ReportingService.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Services\\ReportingService.cs",
+              "RelativeToolTip": "BankCore.Core\\Services\\ReportingService.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAEBVwHUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T17:32:47.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ReportingService.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-929098609\\ReportingService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-929098609\\ReportingService.cs",
+              "ToolTip": "C:\\Users\\belin\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-929098609\\ReportingService.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-929098609\\ReportingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T18:56:27.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": ".editorconfig",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\.editorconfig",
+              "RelativeDocumentMoniker": "BankCore.Core\\Models\\.editorconfig",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\.editorconfig",
+              "RelativeToolTip": "BankCore.Core\\Models\\.editorconfig",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-07-06T19:04:48.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LoanService.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Services\\LoanService.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Services\\LoanService.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Services\\LoanService.cs",
+              "RelativeToolTip": "BankCore.Core\\Services\\LoanService.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAEBVwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T14:31:17.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TransactionType.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\TransactionType.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Models\\TransactionType.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\TransactionType.cs",
+              "RelativeToolTip": "BankCore.Core\\Models\\TransactionType.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAABBwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T18:11:18.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "OperationResult.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\OperationResult.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\OperationResult.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\OperationResult.cs",
+              "RelativeToolTip": "BankCore.Core\\OperationResult.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAIBQwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T17:51:30.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AuditService.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Services\\AuditService.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Services\\AuditService.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Services\\AuditService.cs",
+              "RelativeToolTip": "BankCore.Core\\Services\\AuditService.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAYwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T14:48:57.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LoanApplication.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\LoanApplication.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Models\\LoanApplication.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\LoanApplication.cs",
+              "RelativeToolTip": "BankCore.Core\\Models\\LoanApplication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T18:27:31.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\AuditLog.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Models\\AuditLog.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Models\\AuditLog.cs",
+              "RelativeToolTip": "BankCore.Core\\Models\\AuditLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T18:04:46.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ILoanRepository.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\ILoanRepository.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Interfaces\\ILoanRepository.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\ILoanRepository.cs",
+              "RelativeToolTip": "BankCore.Core\\Interfaces\\ILoanRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAEBUwAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T16:13:12.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "InterestCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Services\\InterestCalculator.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Services\\InterestCalculator.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Services\\InterestCalculator.cs",
+              "RelativeToolTip": "BankCore.Core\\Services\\InterestCalculator.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAMBUwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T17:29:19.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ITransactionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\ITransactionRepository.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Interfaces\\ITransactionRepository.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\ITransactionRepository.cs",
+              "RelativeToolTip": "BankCore.Core\\Interfaces\\ITransactionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T17:23:11.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IReportingService.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\IReportingService.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Interfaces\\IReportingService.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\IReportingService.cs",
+              "RelativeToolTip": "BankCore.Core\\Interfaces\\IReportingService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAIBQwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T17:21:23.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IInterestCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\IInterestCalculator.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Interfaces\\IInterestCalculator.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\IInterestCalculator.cs",
+              "RelativeToolTip": "BankCore.Core\\Interfaces\\IInterestCalculator.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAIBQwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T17:20:17.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IPasswordHasher.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\IPasswordHasher.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Interfaces\\IPasswordHasher.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\IPasswordHasher.cs",
+              "RelativeToolTip": "BankCore.Core\\Interfaces\\IPasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T16:52:08.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IAuditRepository.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\IAuditRepository.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Interfaces\\IAuditRepository.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\IAuditRepository.cs",
+              "RelativeToolTip": "BankCore.Core\\Interfaces\\IAuditRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T16:21:40.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Services\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Services\\PasswordHasher.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Services\\PasswordHasher.cs",
+              "RelativeToolTip": "BankCore.Core\\Services\\PasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T19:30:51.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IAuditService.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\IAuditService.cs",
+              "RelativeDocumentMoniker": "BankCore.Core\\Interfaces\\IAuditService.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.Core\\Interfaces\\IAuditService.cs",
+              "RelativeToolTip": "BankCore.Core\\Interfaces\\IAuditService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T16:19:50.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.App\\Program.cs",
+              "RelativeDocumentMoniker": "BankCore.App\\Program.cs",
+              "ToolTip": "C:\\Users\\belin\\Downloads\\Software Testing Simulation Project (WIL) 2\\Software Testing Simulation Project (WIL)\\BankCoreSolution\\BankCore.App\\Program.cs",
+              "RelativeToolTip": "BankCore.App\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAIBJwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T13:33:19.857Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

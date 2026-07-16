@@ -1,0 +1,17 @@
+Test Case ID,Test Suite,Test Title,Preconditions,Test Steps,Expected Result,Priority,Test Type,Technique Used
+TC-AUTH-001,Authentication,Login valid credentials,"User exists, correct password","1. Call Login(username,password)","Session returned, status success",High,Positive,EP
+TC-AUTH-002,Authentication,Login invalid credentials,"User exists, wrong password","1. Call Login(username,wrong)","Failure: invalid credentials",High,Negative,EP
+TC-AUTH-003,Authentication,Locked account login rejected,"User exists, IsLocked=true","1. Call Login(username,password)","Failure: account locked",High,Negative,EP
+TC-AUTH-004,Authentication,Case sensitivity username,"User exists","1. Call Login(USERNAME uppercase,password)","Either accepted or rejected per policy",Medium,Negative,EP
+TC-AUTH-005,Authentication,Token generation on login,"Valid login","1. Call Login()","Token returned, non-empty",High,Positive,EP
+TC-AUTH-006,Authentication,Token expiry after timeout,"Logged in","1. Wait expiry 2h 2. Call action","Session invalid",High,Negative,State Transition
+TC-AUTH-007,Authentication,Logout invalidates session,"Logged in","1. Call Logout(token)","Session invalidated",High,Positive,EP
+TC-AUTH-008,Authentication,Role access denies admin function to teller,"User Teller logged in","1. Call AdminOnly()","403 or AccessDenied",High,Negative,EP
+TC-AUTH-009,Authentication,Password policy minimum length enforced,"User exists","1. Call ChangePassword(short)","Rejected: too short",High,Negative,BVA
+TC-AUTH-010,Authentication,Password history prevents reuse,"User has old passwords","1. Change to old password","Rejected: history violation",Medium,Negative,Error Guessing
+TC-AUTH-011,Authentication,ChangePassword success flow,"Logged in","1. Call ChangePassword(current,new)","Success and persisted",High,Positive,EP
+TC-AUTH-012,Authentication,Session invalid token rejected,"No session","1. Call protected API with fake token","401 Unauthorized",High,Negative,EP
+TC-AUTH-013,Authentication,Password not stored plaintext,"User exists","1. Query user record","Password hashed",High,Security,EP
+TC-AUTH-014,Authentication,Brute force lockout triggers after N attempts,"User exists","1. Fail login N times","Account locked",High,Security,EG
+TC-AUTH-015,Authentication,Login uses TestContext properties for credentials,"TestContext configured","1. Test reads TestContext, calls Login","No hardcoded passwords",High,Process,EP
+TC-AUTH-016,Authentication,Session timeout inactivity,"Logged in","1. Idle beyond threshold","Session expired",High,Negative,State Transition

@@ -1,0 +1,14 @@
+﻿using BankCore.Core.Models; // ADD THIS LINE
+
+namespace BankCore.Core.Interfaces;
+
+public interface ITransactionRepository
+{
+    Task AddAsync(Transaction transaction);
+    Task<List<Transaction>> GetByAccountIdAsync(int accountId);
+    public Task<List<Transaction>> GetByDateRange(int accountId, DateTime startDate, DateTime endDate)
+    {
+        return Task.FromResult(new List<Transaction>()); // temp
+    }
+
+}

@@ -1,0 +1,11 @@
+Test Case ID,Test Suite,Test Title,Preconditions,Test Steps,Expected Result,Actual Result,Pass/Fail,Defect Reference,Priority,Test Type,Technique Used
+TC-VAL-001,Validation Library,Validate valid AccountID,None,Call ValidateAccountID(12345),Returns true,, , ,High,Positive,EP
+TC-VAL-002,Validation Library,Validate zero AccountID,None,Call ValidateAccountID(0),Returns false or throws,, , ,High,Negative,BVA
+TC-VAL-003,Validation Library,Validate valid amount,None,Call ValidateAmount(100.50),Returns true,, , ,High,Positive,EP
+TC-VAL-004,Validation Library,Validate negative amount,None,Call ValidateAmount(-10),Returns false,, , ,High,Negative,EP
+TC-VAL-005,Validation Library,Validate email format valid,None,Call ValidateEmail("test@bank.co.za"),Returns true,, , ,Medium,Positive,EP
+TC-VAL-006,Validation Library,Validate email missing at sign,None,Call ValidateEmail("testbank.co.za"),Returns false,, , ,Medium,Negative,EP
+TC-VAL-007,Validation Library,Validate phone ZA format,None,Call ValidatePhone("+27842378687"),Returns true,, , ,Medium,Positive,EP
+TC-VAL-008,Validation Library,Validate phone too short,None,Call ValidatePhone("+2784"),Returns false,, , ,Medium,Negative,BVA
+TC-VAL-009,Validation Library,Duplicate transaction ID rejected,None,Seed txn id exists,Call CreateTransaction with same ID,Failure: Duplicate ID,, , ,High,Negative,EG
+TC-VAL-010,Validation Library,Max length string handling,None,Call validation on 1000-char string,No crash and appropriate error or validation result,, , ,Medium,Robustness,EG

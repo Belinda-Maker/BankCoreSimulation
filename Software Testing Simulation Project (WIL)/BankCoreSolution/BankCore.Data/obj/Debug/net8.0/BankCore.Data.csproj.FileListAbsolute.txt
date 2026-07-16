@@ -1,0 +1,15 @@
+C:\Users\belin\Downloads\Software Testing Simulation Project (WIL) 2\Software Testing Simulation Project (WIL)\BankCoreSolution\BankCore.Data\obj\Debug\net8.0\BankCore.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\belin\Downloads\Software Testing Simulation Project (WIL) 2\Software Testing Simulation Project (WIL)\BankCoreSolution\BankCore.Data\obj\Debug\net8.0\BankCore.Data.AssemblyInfoInputs.cache
+C:\Users\belin\Downloads\Software Testing Simulation Project (WIL) 2\Software Testing Simulation Project (WIL)\BankCoreSolution\BankCore.Data\obj\Debug\net8.0\BankCore.Data.AssemblyInfo.cs
+C:\Users\belin\Downloads\Software Testing Simulation Project (WIL) 2\Software Testing Simulation Project (WIL)\BankCoreSolution\BankCore.Data\obj\Debug\net8.0\BankCore.Data.csproj.CoreCompileInputs.cache
+C:\Users\belin\Downloads\Software Testing Simulation Project (WIL) 2\Software Testing Simulation Project (WIL)\BankCoreSolution\BankCore.Data\bin\Debug\net8.0\BankCore.Data.deps.json
+C:\Users\belin\Downloads\Software Testing Simulation Project (WIL) 2\Software Testing Simulation Project (WIL)\BankCoreSolution\BankCore.Data\bin\Debug\net8.0\BankCore.Data.dll
+C:\Users\belin\Downloads\Software Testing Simulation Project (WIL) 2\Software Testing Simulation Project (WIL)\BankCoreSolution\BankCore.Data\bin\Debug\net8.0\BankCore.Data.pdb
+C:\Users\belin\Downloads\Software Testing Simulation Project (WIL) 2\Software Testing Simulation Project (WIL)\BankCoreSolution\BankCore.Data\bin\Debug\net8.0\BankCore.Core.dll
+C:\Users\belin\Downloads\Software Testing Simulation Project (WIL) 2\Software Testing Simulation Project (WIL)\BankCoreSolution\BankCore.Data\bin\Debug\net8.0\BankCore.Core.pdb
+C:\Users\belin\Downloads\Software Testing Simulation Project (WIL) 2\Software Testing Simulation Project (WIL)\BankCoreSolution\BankCore.Data\obj\Debug\net8.0\BankCore.Data.csproj.AssemblyReference.cache
+C:\Users\belin\Downloads\Software Testing Simulation Project (WIL) 2\Software Testing Simulation Project (WIL)\BankCoreSolution\BankCore.Data\obj\Debug\net8.0\BankCore.D44B1CE2.Up2Date
+C:\Users\belin\Downloads\Software Testing Simulation Project (WIL) 2\Software Testing Simulation Project (WIL)\BankCoreSolution\BankCore.Data\obj\Debug\net8.0\BankCore.Data.dll
+C:\Users\belin\Downloads\Software Testing Simulation Project (WIL) 2\Software Testing Simulation Project (WIL)\BankCoreSolution\BankCore.Data\obj\Debug\net8.0\refint\BankCore.Data.dll
+C:\Users\belin\Downloads\Software Testing Simulation Project (WIL) 2\Software Testing Simulation Project (WIL)\BankCoreSolution\BankCore.Data\obj\Debug\net8.0\BankCore.Data.pdb
+C:\Users\belin\Downloads\Software Testing Simulation Project (WIL) 2\Software Testing Simulation Project (WIL)\BankCoreSolution\BankCore.Data\obj\Debug\net8.0\ref\BankCore.Data.dll

@@ -1,0 +1,10 @@
+﻿using BankCore.Core;
+using BankCore.Core.Models;
+
+namespace BankCore.Core.Interfaces;
+
+public interface IAuthService
+{
+    OperationResult<Session> Login(string username, string password);
+    bool HasPermission(string token, string permission);
+}

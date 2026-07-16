@@ -1,0 +1,6 @@
+﻿namespace BankCore.Core.Interfaces;
+
+public interface IInterestCalculator
+{
+    decimal CalculateInterest(decimal balance, decimal rate, int months);
+}

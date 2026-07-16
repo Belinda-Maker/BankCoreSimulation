@@ -1,0 +1,8 @@
+Req ID,Requirement Description,Module,Test Case IDs,Test Status,Defect IDs
+REQ-ACCT-001,System shall allow creation of a new savings account,Account,TC-ACCT-001;TC-ACCT-002,Pending,
+REQ-ACCT-002,Account number shall be auto-generated and unique,Account,TC-ACCT-004;TC-ACCT-005,Pending,
+REQ-TXN-001,Withdrawal shall be rejected if balance is insufficient,Transaction,TC-TXN-013;TC-TXN-021,Pending,
+REQ-INT-001,Interest calculation shall be accurate within 0.01,Interest,TC-INT-001;TC-INT-002;TC-INT-012,Pending,
+REQ-LOAN-001,Loan application shall record application details,Loan,TC-LOAN-001;TC-LOAN-005,Pending,
+REQ-RPT-001,System shall generate account statements,Reporting,TC-RPT-001;TC-RPT-002,Pending,
+REQ-AUTH-001,Unauthenticated users cannot access protected APIs,Authentication,TC-SEC-EG-001,Pending,
